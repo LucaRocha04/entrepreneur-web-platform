@@ -1,0 +1,11 @@
+# Sistema operativo
+Thumbs.db
+.DS_Store
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuración de editores
+.vscode/
+.idea/
